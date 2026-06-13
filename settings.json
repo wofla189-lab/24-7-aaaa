@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "desires36.freeservers.cloud",
-    "port": 36542,
+    "ip": "Desires3.aternos.me",
+    "port": 41736,
     "version": "1.20.1",
     "try-creative": false
   },
@@ -32,8 +32,8 @@
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Subscribe to SoloPlayz!",
-        "Want Cheap Premium MC Server? https://discord.gg/VRMUnDkf95"
+        "Subscribe to ZoroxXD!",
+        "wellcome to desire smp s3"
       ]
     },
     "chat-log": true,
